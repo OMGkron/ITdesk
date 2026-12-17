@@ -1,0 +1,21 @@
+{
+  "name": "itdesk-schedule",
+  "version": "1.0.0",
+  "description": "SaaS pencatat pekerjaan IT Support: deadline, pengingat, statistik, notifikasi, inventaris website",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.22.3",
+    "pg": "^8.23.1"
+  }
+}
